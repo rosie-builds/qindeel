@@ -29,5 +29,6 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: gh-pages
+          force_orphan: true
           user_name: rosie-builds
           user_email: jakifasannb@proton.me
